@@ -165,9 +165,9 @@ class ExpenseViewSet(viewsets.ModelViewSet):
                 ExpenseSplit.objects.create(
                     expense=expense,
                     user=member,
-                    amount_owed=amount_per_person if member != expense.paid_by else Decimal('0.00')
+                    amount_owed=amount_per_person  # Everyone owes the same amount, including payer
                 )
-        
+
         elif expense.split_type == 'exact':
             for split in split_data:
                 user = User.objects.get(id=split['user_id'])

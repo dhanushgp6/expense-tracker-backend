@@ -5,7 +5,7 @@ Here's the updated README.md focused only on the mandatory requirements:
 
 A Django REST Framework API for splitting expenses among groups, similar to Splitwise.
 
-## 1. Problem Statement and Your Approach
+## 1. Problem Statement and My Approach
 
 ### Problem Statement
 Design and implement a backend system for splitting expenses among groups of users, similar to applications like Splitwise. The system should handle multiple split types (equal, exact, percentage), track balances between users, and provide debt settlement functionality with debt simplification.
@@ -229,7 +229,5 @@ for split in unpaid_splits:
 ## 4. Loom Video Link
 
 **Project Demo & Walkthrough**: 
+Loom Video Explanation: https://www.loom.com/share/f4cf8f98eb2f43779408d4b97b493557?sid=885c5c5d-e664-4531-aeb8-bb3ea9410b25
 
-
-
-**This expense tracker demonstrates advanced Django REST Framework skills with complex financial algorithms and robust data handling.**
