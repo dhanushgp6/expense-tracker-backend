@@ -1,0 +1,51 @@
+{
+    "info": {
+        "name": "Expense Tracker API",
+        "description": "Complete API collection for expense splitting app"
+    },
+    "item": [
+        {
+            "name": "Create Group",
+            "request": {
+                "method": "POST",
+                "header": [{"key": "Content-Type", "value": "application/json"}],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"name\": \"Test Group\",\n    \"description\": \"Test group for expenses\",\n    \"member_ids\": [1, 2, 3]\n}"
+                },
+                "url": "http://127.0.0.1:8000/api/groups/"
+            }
+        },
+        {
+            "name": "Add Equal Split Expense",
+            "request": {
+                "method": "POST",
+                "header": [{"key": "Content-Type", "value": "application/json"}],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"group\": 1,\n    \"description\": \"Dinner\",\n    \"total_amount\": 1200,\n    \"paid_by\": 1,\n    \"split_type\": \"equal\"\n}"
+                },
+                "url": "http://127.0.0.1:8000/api/expenses/"
+            }
+        },
+        {
+            "name": "Get Group Balances",
+            "request": {
+                "method": "GET",
+                "url": "http://127.0.0.1:8000/api/groups/1/balances/"
+            }
+        },
+        {
+            "name": "Create Settlement",
+            "request": {
+                "method": "POST",
+                "header": [{"key": "Content-Type", "value": "application/json"}],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"from_user_id\": 2,\n    \"to_user_id\": 1,\n    \"amount\": 300,\n    \"group\": 1\n}"
+                },
+                "url": "http://127.0.0.1:8000/api/settlements/"
+            }
+        }
+    ]
+}
