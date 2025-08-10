@@ -41,7 +41,7 @@ Design and implement a backend system for splitting expenses among groups of use
 ### How to Run the Project
 
 **Step 1: Clone the Repository**
-git clone https://github.com/yourusername/expense-tracker-backend.git
+git clone https://github.com/dhanushgp6/expense-tracker-backend
 cd expense-tracker-backend
 
 
